@@ -1,19 +1,18 @@
-# :earth_americas: GDP dashboard template
+# GDP Dashboard
 
-A simple Streamlit app showing the GDP of different countries in the world.
+Interactive Streamlit application for exploring historical country-wise GDP data from CSV datasets using Pandas.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gdp-dashboard-template.streamlit.app/)
+## Tech Stack
 
-### How to run it on your own machine
+- Python
+- Streamlit
+- Pandas
 
-1. Install the requirements
+## Running Locally
 
-   ```
-   $ pip install -r requirements.txt
-   ```
-
-2. Run the app
-
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+```bash
+git clone https://github.com/rohitsingh-dev-85/gdp-dashboard.git
+cd gdp-dashboard
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
